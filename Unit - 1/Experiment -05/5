@@ -1,0 +1,26 @@
+% Facts: student(Name, Marks)
+
+student(anu, 95).
+student(ravi, 75).
+student(priya, 55).
+student(rahul, 32).
+student(sita, 88).
+student(aman, 45).
+
+% Rules
+
+% Topper: Marks >= 85
+topper(Name) :-
+    student(Name, Marks),
+    Marks >= 85.
+
+% Average Performer: Marks >= 50 and < 85
+average(Name) :-
+    student(Name, Marks),
+    Marks >= 50,
+    Marks < 85.
+
+% Failed Student: Marks < 40
+failed(Name) :-
+    student(Name, Marks),
+    Marks < 40.
